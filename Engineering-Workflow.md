@@ -1,10 +1,13 @@
-## Required checks
+Minimum contributor baseline:
 
-| Type | Command |
-| --- | --- |
-| Build | `cargo build --workspace --release --locked` |
-| Tests | `cargo nextest run --workspace --locked` + `cargo test --doc --workspace --locked` |
-| Lint | `cargo clippy --workspace --all-targets --locked -- -D warnings` |
-| Full gate | `sh scripts/check.sh` |
+```sh
+cargo fmt --all -- --check
+cargo clippy --workspace --all-targets --locked -- -D warnings
+cargo nextest run --workspace --locked
+cargo test --doc --workspace --locked
+```
 
-Refs: [docs/engineering.md](https://github.com/Langspan/LangSpan.dev/blob/main/docs/engineering.md), [docs/engineering-standard.md](https://github.com/Langspan/LangSpan.dev/blob/main/docs/engineering-standard.md).
+Policy and standards:
+- [Engineering](https://github.com/Langspan/LangSpan.dev/blob/main/docs/engineering.md)
+- [Process](https://github.com/Langspan/LangSpan.dev/blob/main/docs/development-process.md)
+- [Standard](https://github.com/Langspan/LangSpan.dev/blob/main/docs/engineering-standard.md)

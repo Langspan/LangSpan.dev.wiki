@@ -1,11 +1,11 @@
-## Event-derived state
+State is event-first and persisted locally. Current views are derived from stored events plus receipts.
 
-Current state is derived from persisted events, not maintained as a separate authority.
-
-| Area | Examples |
+| Area | Summary |
 | --- | --- |
-| Coordination | workspaces, sessions, intents, leases |
-| Checks | checks, landings, turns, queues |
-| Context | notes, messages, recap history |
+| Event log | Ordered coordination activity |
+| Receipts | Retry identity and mutation safety |
+| Derived state | Rebuilt from validated records |
+| Retention | Optional bounded compaction |
 
-Refs: [core state](https://github.com/Langspan/LangSpan.dev/blob/main/crates/langspan-core/src/lib.rs), [architecture notes](https://github.com/Langspan/LangSpan.dev/blob/main/docs/architecture.md).
+- [Store](https://github.com/Langspan/LangSpan.dev/blob/main/src/store.rs)
+- [Retention](https://github.com/Langspan/LangSpan.dev/blob/main/src/store/retention.rs)

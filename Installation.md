@@ -1,17 +1,11 @@
-## Release install
+Install paths:
 
-```sh
-curl -fsSL https://github.com/Langspan/LangSpan.dev/releases/latest/download/install.sh | sh
-```
+- Release install script
+- Manual archive install with checksum verification
+- Build from source
 
-## Source build
+References:
+- [Install guide](https://github.com/Langspan/LangSpan.dev/blob/main/docs/install.md)
+- [README quickstart](https://github.com/Langspan/LangSpan.dev/blob/main/README.md)
 
-```sh
-git clone https://github.com/Langspan/LangSpan.dev.git
-cd LangSpan.dev
-cargo build --workspace --release --locked
-```
-
-Then run `langspan setup`.
-
-Ref: [docs/install.md](https://github.com/Langspan/LangSpan.dev/blob/main/docs/install.md).
+Removal: `langspan uninstall --purge --apply`.

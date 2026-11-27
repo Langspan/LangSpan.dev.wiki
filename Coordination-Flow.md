@@ -1,20 +1,14 @@
-## Overlap handling
+Edit admission is request-based and idempotent: hooks/clients send typed commands, daemon evaluates conflicts and staleness, then returns outcomes and records events.
 
 ```mermaid
 sequenceDiagram
-  participant A as SessionA
-  participant B as SessionB
+  participant H as Hook
   participant D as Daemon
   participant C as Core
-  A->>D: admit
-  D->>C: decide
-  C-->>D: lease
-  B->>D: admit
-  D->>C: decide
-  C-->>D: refusal
-  A->>D: complete
+  H->>D: Admit request
+  D->>C: Decide
+  C-->>D: Admitted or Refused
+  D-->>H: Outcome
 ```
 
-Admission is cooperative and lease-based. Refusals return bounded conflict context; retries are request-id based.
-
-Refs: [admission.rs](https://github.com/Langspan/LangSpan.dev/blob/main/crates/langspan-core/src/admission.rs), [core state machine](https://github.com/Langspan/LangSpan.dev/blob/main/crates/langspan-core/src/lib.rs).
+- [Admission model](https://github.com/Langspan/LangSpan.dev/blob/main/crates/langspan-core/src/admission.rs)

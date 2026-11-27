@@ -1,4 +1,1 @@
-These pages provide compact index documents for coding agents.
-
-- [[AGENTS.md|AGENTSmd]]
-- [[llms.txt|llmstxt]]
+Agent-oriented indexes are provided in [[AGENTS.md]] and [[llms.txt]]. Use these pages to bootstrap retrieval of this wiki by slug.

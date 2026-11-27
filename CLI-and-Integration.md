@@ -1,13 +1,10 @@
-## Shared contract surfaces
+LangSpan integration surfaces:
 
-CLI, hooks, and MCP all map to the same operations.
+- **Hooks** for automatic admission and briefings
+- **CLI** for setup, runtime, and operations
+- **MCP** for tool-driven integrations
 
-```mermaid
-flowchart LR
-  CLI --> Router
-  Hooks --> Router
-  MCP --> Router
-  Router --> Core
-```
-
-Refs: [src/main.rs](https://github.com/Langspan/LangSpan.dev/blob/main/src/main.rs), [src/cli/run.rs](https://github.com/Langspan/LangSpan.dev/blob/main/src/cli/run.rs), [docs/usage.md](https://github.com/Langspan/LangSpan.dev/blob/main/docs/usage.md).
+Key code paths:
+- [main.rs](https://github.com/Langspan/LangSpan.dev/blob/main/src/main.rs)
+- [cli/run.rs](https://github.com/Langspan/LangSpan.dev/blob/main/src/cli/run.rs)
+- [mcp.rs](https://github.com/Langspan/LangSpan.dev/blob/main/src/mcp.rs)

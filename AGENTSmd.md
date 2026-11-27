@@ -3,21 +3,22 @@ You can add this to your repository root as `AGENTS.md` to give AI coding agents
 ```md
 # LangSpan
 > Local-first coordination for coding agents in one repository.
-Wiki: https://github.com/Langspan/LangSpan.dev/wiki
-Read pages as: {base}/{Page-Slug}
-Read sections as: {base}/{Page-Slug}#{Section-Slug}
 
-|Home
-|Architecture
-|  Coordination-Flow
-|  Storage-and-Events
-|CLI-and-Integration
-|  CLI-Reference
-|  MCP-Server
-|Setup-and-Development
-|  Installation
-|  Engineering-Workflow
-|For-Agents
-|  AGENTSmd
-|  llmstxt
+Base URL: https://github.com/Langspan/LangSpan.dev/wiki
+Read page: {base}/{Page-Slug}
+Read section: {base}/{Page-Slug}#{Section-Slug}
+
+|Home: Overview
+|Architecture: System structure
+|  Coordination-Flow: Admission lifecycle
+|  Storage-and-Events: Persistence model
+|CLI-and-Integration: Integration surfaces
+|  CLI-Reference: Command groups
+|  MCP-Server: MCP behavior
+|Setup-and-Development: Contributor workflow
+|  Installation: Install paths
+|  Engineering-Workflow: Required checks
+|For-Agents: Agent indexes
+|  AGENTSmd: AGENTS template
+|  llmstxt: llms sitemap
 ```
